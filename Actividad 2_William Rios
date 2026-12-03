@@ -1,3 +1,7 @@
+# Escenario 4: Control de Flujo en Destiladora de Bioetanol (Flujómetro Electromagnético) 
+# Transductor XMLP010BC71F
+# William Antonio Rios Castillo
+
 Código corregido
 temperatura = 100
 sistema_activo = True
