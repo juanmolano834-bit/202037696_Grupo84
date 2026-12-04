@@ -1,4 +1,3 @@
-
 # Configuración de registros del medidor SDM630
 
 power_sdm = {
@@ -20,7 +19,6 @@ power_sdm = {
 }
 
 # Consultar los registros del medidor SDM630
-
 print("=== CONSULTA DE REGISTROS DEL MEDIDOR SDM630 ===")
 
 intentos = 0
@@ -42,10 +40,19 @@ while intentos < max_intentos:
         print("\n=== REGISTRO ENCONTRADO ===")
         print("Direccion:", direccion)
         print("Fase:", registro.get("phase", "No definida"))
-        print("Formato de datos:", registro.get("data_format", "No definido"))
-        print("Umbral de alarma:", registro.get("alarm_threshold", "No definido"))
+        print(
+            "Formato de datos:",
+            registro.get("data_format", "No definido")
+        )
+        print(
+            "Umbral de alarma:",
+            registro.get("alarm_threshold", "No definido")
+        )
     else:
-        print("\nError: la direccion ingresada no existe en el diccionario.")
+        print(
+            "\nError: la direccion ingresada "
+            "no existe en el diccionario."
+        )
 
     intentos += 1
 

@@ -15,7 +15,7 @@ while sistema_activo and lecturas < max_lecturas:
         print("Estado: Calentando autoclave")
         temperatura += 2
 
-    elif temperatura >= 115 and temperatura <= 121:
+    elif 115 <= temperatura <= 121:
         print("Temperatura:", temperatura, "°C")
         print("Estado: Fase estable de esterilización")
         temperatura += 1
